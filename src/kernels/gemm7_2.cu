@@ -1,0 +1,189 @@
+#include "gemm_kernels.cuh"
+#include <stdio.h>
+
+// constexpr uint MM = 4096;
+// constexpr uint MN = 4096;
+// constexpr uint MK = 4096;
+// constexpr uint BM = 64;
+// constexpr uint BK = 8;
+// constexpr uint BN = 128;
+// constexpr uint TM = 4;
+// constexpr uint TN = 4;
+// constexpr uint WM = 32;
+// constexpr uint WN = 64;
+// constexpr uint WMITER = 2;
+// constexpr uint WARPSIZE = 32;
+
+constexpr uint WNITER = WM * WN / (TM * TN * WMITER * WARPSIZE);
+
+// MM=${MM:-4096}
+// MN=${MN:-4096}
+// MK=${MK:-4096}
+// BlockX=${BlockX:-8}
+// BlockY=${BlockY:-8}
+// BM=${BM:-64}
+// BK=${BK:-8}
+// BN=${BN:-128}
+// TM=${TM:-4}
+// TN=${TN:-4}
+// WM=${WM:-32}
+// WN=${WN:-64}
+// WMITER=${WMITER:-2}
+
+
+__global__ void __launch_bounds__(BM * BN / WM / WN * WARPSIZE) gemm_7_2(
+    const uint M, const uint N, const uint K,
+    const float *A, const float *B, float *C,
+    const float alpha, const float beta)
+{
+    // const uint blockX = blockDim.y;
+    // const uint blockY = blockDim.x;
+    const uint threadNum = threadIdx.x;
+
+    // block and thread position
+    const uint blockRow = blockIdx.y;
+    const uint blockCol = blockIdx.x;
+    // const uint threadCol = threadNum % blockY;
+    // const uint threadRow = threadNum / blockX;
+    
+    // warp position
+    const uint warpX = WM / (WMITER * TM); // number of threads needed in vertical direction
+    const uint warpY = WN / (WNITER * TN);
+    const uint warpIdx = threadNum / WARPSIZE;
+    const uint warpRow = warpIdx / (BN / WN);
+    const uint warpCol = warpIdx % (BN / WN);
+    const uint wthreadNum = threadNum % WARPSIZE;
+    const uint wthreadRow = wthreadNum / warpY;
+    const uint wthreadCol = wthreadNum % warpY;
+    const uint warpSubX = WM / WMITER; // 每一次遍历WMITER时，warp在垂直方向上处理的跨度
+    const uint warpSubY = WN / WNITER;
+
+    // load data (float2 vectorization)
+    const uint loadsPerRowA = BK / 2;
+    const uint loadRowA = threadNum / loadsPerRowA;
+    const uint loadColA = threadNum % loadsPerRowA;
+    const uint numLoadsA = BM * BK / ((BM * BN / WM / WN * WARPSIZE) * 2);
+    const uint rowsPerLoadA = BM / numLoadsA;
+
+    const uint loadsPerRowB = BN / 2;
+    const uint loadRowB = threadNum / loadsPerRowB;
+    const uint loadColB = threadNum % loadsPerRowB;
+    const uint numLoadsB = BN * BK / ((BM * BN / WM / WN * WARPSIZE) * 2);
+    const uint rowsPerLoadB = BK / numLoadsB;
+
+    // offset (row-major: A[MxK], B[KxN], C[MxN])
+    A += blockIdx.y * BM * MK;
+    B += blockIdx.x * BN;
+    C += blockIdx.y * BM * MN + blockIdx.x * BN;
+
+    // shared memory
+    __shared__ float As[BM * BK], Bs[BN * BK];
+
+    // registers
+    float regA[WMITER * TM] = {}, regB[WNITER * TN] = {}, regRes[WMITER * TM * WNITER * TN] = {};
+
+    for (uint bl = 0; bl < MK; bl += BK) {
+        // load from gmem
+        __syncthreads();
+
+        for (uint offsetA = 0; offsetA < BM; offsetA += rowsPerLoadA) {
+            const float2 tmp = reinterpret_cast<const float2*>(A + (offsetA + loadRowA) * MK + loadColA * 2)[0];
+            
+            As[(loadColA * 2 + 0) * BM + offsetA + loadRowA] = tmp.x;
+            As[(loadColA * 2 + 1) * BM + offsetA + loadRowA] = tmp.y;
+        }
+        for (uint offsetB = 0; offsetB < BK; offsetB += rowsPerLoadB) {
+            reinterpret_cast<float2*>(Bs + (offsetB + loadRowB) * BN + loadColB * 2)[0]
+            = reinterpret_cast<const float2*>(B + (offsetB + loadRowB) * MN + loadColB * 2)[0];
+        }
+        __syncthreads();
+
+        // loop over BK
+        for (uint t = 0; t < BK; ++t) {
+            // load into regs
+            for (uint im = 0; im < WMITER; ++im) {
+                for (uint jm = 0; jm < TM; ++jm) {
+                    regA[im * TM + jm] = As[t * BM + (warpRow * WM + im * warpSubX + wthreadRow * TM + jm)];
+                }
+            }    
+            for (uint in = 0; in < WNITER; ++in) {
+                for (uint jn = 0; jn < TN; ++jn) {
+                    regB[in * TN + jn] = Bs[t * BN + (warpCol * WN + in * warpSubY + wthreadCol * TN + jn)];
+                }
+            }
+
+            // calculate the outer product
+            for (uint im = 0; im < WMITER; ++im) {
+                for (uint in = 0; in < WNITER; ++in) {
+                    for (uint jm = 0; jm < TM; ++jm) {
+                        for (uint jn = 0; jn < TN; ++jn) {
+                            regRes[(im * TM + jm) * (TN * WNITER) + (in * TN + jn)] += 
+                                regA[im * TM + jm] * regB[in * TN + jn];
+                        }
+                    }
+                }
+            }
+        }
+
+        A += BK;
+        B += BK * MN;
+    }
+
+    // store results
+    for (uint im = 0; im < WMITER; ++im) {
+        for (uint in = 0; in < WNITER; ++in) {
+            float* C_base = C + (warpRow * WM + im * warpSubX + wthreadRow * TM) * MN
+                + (warpCol * WN + in * warpSubY + wthreadCol * TN);
+            for (uint jm = 0; jm < TM; ++jm) {
+                for (uint jn = 0; jn < TN; jn += 2) {
+                    float2 Ctmp = reinterpret_cast<float2*>(C_base + jm * MN + jn)[0];
+                    const float2* Rtmp = reinterpret_cast<const float2*>(regRes + (im * TM + jm) * (TN * WNITER) + (in * TN + jn));
+                    Ctmp.x = alpha * Rtmp->x + beta * Ctmp.x;
+                    Ctmp.y = alpha * Rtmp->y + beta * Ctmp.y;
+                    reinterpret_cast<float2*>(C_base + jm * MN + jn)[0] = Ctmp;
+                }
+            }
+        }
+    }
+    
+}
+
+void launch_gemm_7_2(const GemmParams &p, const float *A, const float *B, float *C, cudaStream_t stream)
+{
+    // requires: MM, MN, MK, BM, BN, BK, TM, TN, WM, WN, WMITER
+    // 1. 每次尝试加载A(BM*BK)和B(BN*BK)的数据到SMEM；
+    // 2. 接下来iterate over BK，对于每一个t，我们需要求解当前对应两个向量的外积；
+    // 3. 把BM*BN的块分为小块，每块大小为WM*WN，交给一个warp处理；
+    // 4. 把每个warp要计算的东西分成WMITER*WNITER块，迭代处理每一块；
+    // 5. 最后每个thread处理TM*TN个元素.
+    // WM / (WMITER * TM) 是竖着需要的thread数量；
+    // WN / (WNITER * TN) 是横着需要的thread数量，两者乘积为WARPSIZE。
+    // block内thread数量为(BM / WM) * (BN / WN) * WARPSIZE
+    assert(MM % BM == 0);
+    assert(MN % BN == 0);
+    assert(MK % BK == 0);
+    assert(BM % WM == 0);
+    assert(BN % WN == 0);
+    assert(WM % WMITER == 0);
+    assert(WM % (WMITER * TM) == 0);
+    assert(WN % TN == 0);
+    assert(WM * WN % (TM * TN * WMITER * WARPSIZE) == 0);
+    assert(WNITER == WM * WN / (TM * TN * WMITER * WARPSIZE));
+    const uint blockX = BM / (WMITER * TM);
+    const uint blockY = BN / (WNITER * TN);
+    assert((BM * BK) % (blockX * blockY * 2) == 0);
+    assert((BN * BK) % (blockX * blockY * 2) == 0);
+    const uint numloadsA = (BM * BK) / (blockX * blockY * 2);
+    const uint numloadsB = (BN * BK) / (blockX * blockY * 2);
+    assert(BM % numloadsA == 0);
+    assert(BK % numloadsB == 0);
+    assert((blockX * blockY * 2) % BN == 0);
+    assert((blockX * blockY * 2) % BK == 0);
+    assert(BN % 2 == 0);
+    assert(BK % 2 == 0);
+    assert(TN % 2 == 0); // 保证可以使用 float2 存储
+    dim3 block(blockX * blockY);
+    dim3 grid(CEIL_DIV(p.N, BN), CEIL_DIV(p.M, BM)); // 注意这里的顺序，和kernel内的blockRow/blockCol对应
+    gemm_7_2<<<grid, block, 0, stream>>>(p.M, p.N, p.K, A, B, C, p.alpha, p.beta);
+    // the third parameter is the bytes of dynamic shared memory
+}

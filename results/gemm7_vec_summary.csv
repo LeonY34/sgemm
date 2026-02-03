@@ -1,0 +1,2 @@
+timestamp,kernel,MM,MN,MK,BlockX,BlockY,BM,BK,BN,TM,TN,WM,WN,WMITER,ALPHA,BETA,duration_ns
+2026-02-02T13:17:51Z,gemm7_vec,4096,4096,4096,8,8,64,8,128,4,4,32,64,2,0.4,0.6,2428891

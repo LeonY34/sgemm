@@ -1,0 +1,3503 @@
+Skipping known configuration: BM=4, BK=4, BN=4, TM=1, TN=4
+Skipping known configuration: BM=4, BK=4, BN=8, TM=1, TN=8
+Skipping known configuration: BM=4, BK=4, BN=8, TM=2, TN=4
+Skipping known configuration: BM=4, BK=4, BN=16, TM=1, TN=16
+Skipping known configuration: BM=4, BK=4, BN=16, TM=2, TN=8
+Skipping known configuration: BM=4, BK=4, BN=16, TM=4, TN=4
+Skipping known configuration: BM=4, BK=4, BN=32, TM=1, TN=32
+Skipping known configuration: BM=4, BK=4, BN=32, TM=2, TN=16
+Skipping known configuration: BM=4, BK=4, BN=32, TM=4, TN=8
+Skipping known configuration: BM=4, BK=4, BN=64, TM=1, TN=64
+Skipping known configuration: BM=4, BK=4, BN=64, TM=2, TN=32
+Skipping known configuration: BM=4, BK=4, BN=64, TM=4, TN=16
+Skipping known configuration: BM=4, BK=4, BN=128, TM=1, TN=128
+Skipping known configuration: BM=4, BK=4, BN=128, TM=2, TN=64
+Testing configuration: BM=4, BK=4, BN=128, TM=4, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 51903427 ns
+Duration: 51903427 ns
+Testing configuration: BM=4, BK=8, BN=8, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 36567008 ns
+Duration: 36567008 ns
+Testing configuration: BM=4, BK=8, BN=16, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29330298 ns
+Duration: 29330298 ns
+Testing configuration: BM=4, BK=8, BN=16, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 25440392 ns
+Duration: 25440392 ns
+Testing configuration: BM=4, BK=8, BN=32, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 28462653 ns
+Duration: 28462653 ns
+Testing configuration: BM=4, BK=8, BN=32, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 25658856 ns
+Duration: 25658856 ns
+Testing configuration: BM=4, BK=8, BN=32, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 23102033 ns
+Duration: 23102033 ns
+Testing configuration: BM=4, BK=8, BN=64, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 28612927 ns
+Duration: 28612927 ns
+Testing configuration: BM=4, BK=8, BN=64, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 25533161 ns
+Duration: 25533161 ns
+Testing configuration: BM=4, BK=8, BN=64, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 22798454 ns
+Duration: 22798454 ns
+Testing configuration: BM=4, BK=8, BN=128, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 27954727 ns
+Duration: 27954727 ns
+Testing configuration: BM=4, BK=8, BN=128, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 27891656 ns
+Duration: 27891656 ns
+Testing configuration: BM=4, BK=8, BN=128, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 23592438 ns
+Duration: 23592438 ns
+Testing configuration: BM=4, BK=16, BN=16, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24418002 ns
+Duration: 24418002 ns
+Testing configuration: BM=4, BK=16, BN=32, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 26262540 ns
+Duration: 26262540 ns
+Testing configuration: BM=4, BK=16, BN=32, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 23296852 ns
+Duration: 23296852 ns
+Testing configuration: BM=4, BK=16, BN=64, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 27830149 ns
+Duration: 27830149 ns
+Testing configuration: BM=4, BK=16, BN=64, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24113009 ns
+Duration: 24113009 ns
+Testing configuration: BM=4, BK=16, BN=64, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 46571018 ns
+Duration: 46571018 ns
+Testing configuration: BM=4, BK=16, BN=128, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 77565606 ns
+Duration: 77565606 ns
+Testing configuration: BM=4, BK=16, BN=128, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 59209520 ns
+Duration: 59209520 ns
+Testing configuration: BM=4, BK=16, BN=128, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 45350652 ns
+Duration: 45350652 ns
+Testing configuration: BM=4, BK=32, BN=32, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 54516733 ns
+Duration: 54516733 ns
+Testing configuration: BM=4, BK=32, BN=64, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 59242114 ns
+Duration: 59242114 ns
+Testing configuration: BM=4, BK=32, BN=64, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 45704982 ns
+Duration: 45704982 ns
+Testing configuration: BM=4, BK=32, BN=128, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 79462845 ns
+Duration: 79462845 ns
+Testing configuration: BM=4, BK=32, BN=128, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 53160985 ns
+Duration: 53160985 ns
+Testing configuration: BM=4, BK=32, BN=128, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 44991713 ns
+Duration: 44991713 ns
+Testing configuration: BM=4, BK=64, BN=64, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 54101243 ns
+Duration: 54101243 ns
+Testing configuration: BM=4, BK=64, BN=128, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 66324821 ns
+Duration: 66324821 ns
+Testing configuration: BM=4, BK=64, BN=128, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 26740589 ns
+Duration: 26740589 ns
+Testing configuration: BM=4, BK=128, BN=128, TM=1, TN=4
+nvcc failed ptxas error   : Entry function '_Z14sgemmVectorizeiiifPfS_fS_' uses too much shared data (0x10800 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_6jjjPKfS0_Pfff' uses too much shared data (0x10800 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z17sgemm2DWarpTilingiiifPKfS0_fPf' uses too much shared data (0x10800 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z13gemm_5_originjjjPKfS0_Pfff' uses too much shared data (0x10800 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z8gemm_5_2jjjPKfS0_Pfff' uses too much shared data (0x10800 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_5jjjPKfS0_Pfff' uses too much shared data (0x10800 bytes, 0xc000 max)
+Configuration failed correctness check.
+Testing configuration: BM=8, BK=4, BN=8, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 67216625 ns
+Duration: 67216625 ns
+Testing configuration: BM=8, BK=4, BN=8, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 63673808 ns
+Duration: 63673808 ns
+Testing configuration: BM=8, BK=4, BN=16, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19911376 ns
+Duration: 19911376 ns
+Testing configuration: BM=8, BK=4, BN=16, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 36056929 ns
+Duration: 36056929 ns
+Testing configuration: BM=8, BK=4, BN=16, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 35721857 ns
+Duration: 35721857 ns
+Testing configuration: BM=8, BK=4, BN=32, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 33452065 ns
+Duration: 33452065 ns
+Testing configuration: BM=8, BK=4, BN=32, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24643433 ns
+Duration: 24643433 ns
+Testing configuration: BM=8, BK=4, BN=32, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 21078826 ns
+Duration: 21078826 ns
+Testing configuration: BM=8, BK=4, BN=32, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20959850 ns
+Duration: 20959850 ns
+Testing configuration: BM=8, BK=4, BN=64, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 38220052 ns
+Duration: 38220052 ns
+Testing configuration: BM=8, BK=4, BN=64, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 35484215 ns
+Duration: 35484215 ns
+Testing configuration: BM=8, BK=4, BN=64, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29193341 ns
+Duration: 29193341 ns
+Testing configuration: BM=8, BK=4, BN=64, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 27029502 ns
+Duration: 27029502 ns
+Testing configuration: BM=8, BK=4, BN=128, TM=1, TN=128
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 42604906 ns
+Duration: 42604906 ns
+Testing configuration: BM=8, BK=4, BN=128, TM=2, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 42496006 ns
+Duration: 42496006 ns
+Testing configuration: BM=8, BK=4, BN=128, TM=4, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 43063078 ns
+Duration: 43063078 ns
+Testing configuration: BM=8, BK=4, BN=128, TM=8, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 30029301 ns
+Duration: 30029301 ns
+Testing configuration: BM=8, BK=8, BN=4, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 82687078 ns
+Duration: 82687078 ns
+Testing configuration: BM=8, BK=8, BN=8, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 38852774 ns
+Duration: 38852774 ns
+Testing configuration: BM=8, BK=8, BN=8, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 56633227 ns
+Duration: 56633227 ns
+Testing configuration: BM=8, BK=8, BN=8, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 45158363 ns
+Duration: 45158363 ns
+Testing configuration: BM=8, BK=8, BN=16, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24403066 ns
+Duration: 24403066 ns
+Testing configuration: BM=8, BK=8, BN=16, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 41226112 ns
+Duration: 41226112 ns
+Testing configuration: BM=8, BK=8, BN=16, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20941536 ns
+Duration: 20941536 ns
+Testing configuration: BM=8, BK=8, BN=16, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 34152908 ns
+Duration: 34152908 ns
+Testing configuration: BM=8, BK=8, BN=16, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 30196242 ns
+Duration: 30196242 ns
+Testing configuration: BM=8, BK=8, BN=32, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20580607 ns
+Duration: 20580607 ns
+Testing configuration: BM=8, BK=8, BN=32, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 35569767 ns
+Duration: 35569767 ns
+Testing configuration: BM=8, BK=8, BN=32, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19305217 ns
+Duration: 19305217 ns
+Testing configuration: BM=8, BK=8, BN=32, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 31436717 ns
+Duration: 31436717 ns
+Testing configuration: BM=8, BK=8, BN=32, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 18160097 ns
+Duration: 18160097 ns
+Testing configuration: BM=8, BK=8, BN=32, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29522734 ns
+Duration: 29522734 ns
+Testing configuration: BM=8, BK=8, BN=32, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29274287 ns
+Duration: 29274287 ns
+Testing configuration: BM=8, BK=8, BN=64, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29367311 ns
+Duration: 29367311 ns
+Testing configuration: BM=8, BK=8, BN=64, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 35672773 ns
+Duration: 35672773 ns
+Testing configuration: BM=8, BK=8, BN=64, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29486508 ns
+Duration: 29486508 ns
+Testing configuration: BM=8, BK=8, BN=64, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 33308260 ns
+Duration: 33308260 ns
+Testing configuration: BM=8, BK=8, BN=64, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 25360403 ns
+Duration: 25360403 ns
+Testing configuration: BM=8, BK=8, BN=64, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 28956300 ns
+Duration: 28956300 ns
+Testing configuration: BM=8, BK=8, BN=64, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 21996951 ns
+Duration: 21996951 ns
+Testing configuration: BM=8, BK=8, BN=64, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 27398222 ns
+Duration: 27398222 ns
+Testing configuration: BM=8, BK=8, BN=128, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14934085 ns
+Duration: 14934085 ns
+Testing configuration: BM=8, BK=8, BN=128, TM=1, TN=128
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 42172020 ns
+Duration: 42172020 ns
+Testing configuration: BM=8, BK=8, BN=128, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 38234008 ns
+Duration: 38234008 ns
+Testing configuration: BM=8, BK=8, BN=128, TM=2, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 34893468 ns
+Duration: 34893468 ns
+Testing configuration: BM=8, BK=8, BN=128, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 28946857 ns
+Duration: 28946857 ns
+Testing configuration: BM=8, BK=8, BN=128, TM=4, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 33918047 ns
+Duration: 33918047 ns
+Testing configuration: BM=8, BK=8, BN=128, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 25392238 ns
+Duration: 25392238 ns
+Testing configuration: BM=8, BK=8, BN=128, TM=8, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 30606531 ns
+Duration: 30606531 ns
+Testing configuration: BM=8, BK=16, BN=8, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 37383476 ns
+Duration: 37383476 ns
+Testing configuration: BM=8, BK=16, BN=16, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20948277 ns
+Duration: 20948277 ns
+Testing configuration: BM=8, BK=16, BN=16, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29345027 ns
+Duration: 29345027 ns
+Testing configuration: BM=8, BK=16, BN=16, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 26115274 ns
+Duration: 26115274 ns
+Testing configuration: BM=8, BK=16, BN=32, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20549909 ns
+Duration: 20549909 ns
+Testing configuration: BM=8, BK=16, BN=32, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29403332 ns
+Duration: 29403332 ns
+Testing configuration: BM=8, BK=16, BN=32, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16505406 ns
+Duration: 16505406 ns
+Testing configuration: BM=8, BK=16, BN=32, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29453826 ns
+Duration: 29453826 ns
+Testing configuration: BM=8, BK=16, BN=32, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 26752201 ns
+Duration: 26752201 ns
+Testing configuration: BM=8, BK=16, BN=64, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 37887539 ns
+Duration: 37887539 ns
+Testing configuration: BM=8, BK=16, BN=64, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29305251 ns
+Duration: 29305251 ns
+Testing configuration: BM=8, BK=16, BN=64, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29319075 ns
+Duration: 29319075 ns
+Testing configuration: BM=8, BK=16, BN=64, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29174787 ns
+Duration: 29174787 ns
+Testing configuration: BM=8, BK=16, BN=64, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 21609971 ns
+Duration: 21609971 ns
+Testing configuration: BM=8, BK=16, BN=64, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24581165 ns
+Duration: 24581165 ns
+Testing configuration: BM=8, BK=16, BN=64, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 23829316 ns
+Duration: 23829316 ns
+Testing configuration: BM=8, BK=16, BN=128, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 53385626 ns
+Duration: 53385626 ns
+Testing configuration: BM=8, BK=16, BN=128, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29124375 ns
+Duration: 29124375 ns
+Testing configuration: BM=8, BK=16, BN=128, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 37424995 ns
+Duration: 37424995 ns
+Testing configuration: BM=8, BK=16, BN=128, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 37724288 ns
+Duration: 37724288 ns
+Testing configuration: BM=8, BK=16, BN=128, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 23846595 ns
+Duration: 23846595 ns
+Testing configuration: BM=8, BK=16, BN=128, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 26285884 ns
+Duration: 26285884 ns
+Testing configuration: BM=8, BK=16, BN=128, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20929417 ns
+Duration: 20929417 ns
+Testing configuration: BM=8, BK=16, BN=128, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20639978 ns
+Duration: 20639978 ns
+Testing configuration: BM=8, BK=32, BN=16, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29245299 ns
+Duration: 29245299 ns
+Testing configuration: BM=8, BK=32, BN=32, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 21506151 ns
+Duration: 21506151 ns
+Testing configuration: BM=8, BK=32, BN=32, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29923045 ns
+Duration: 29923045 ns
+Testing configuration: BM=8, BK=32, BN=32, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 25247102 ns
+Duration: 25247102 ns
+Testing configuration: BM=8, BK=32, BN=64, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 38220923 ns
+Duration: 38220923 ns
+Testing configuration: BM=8, BK=32, BN=64, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 37669789 ns
+Duration: 37669789 ns
+Testing configuration: BM=8, BK=32, BN=64, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24887166 ns
+Duration: 24887166 ns
+Testing configuration: BM=8, BK=32, BN=64, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29403698 ns
+Duration: 29403698 ns
+Testing configuration: BM=8, BK=32, BN=64, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 26021915 ns
+Duration: 26021915 ns
+Testing configuration: BM=8, BK=32, BN=128, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 51847831 ns
+Duration: 51847831 ns
+Testing configuration: BM=8, BK=32, BN=128, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 53717106 ns
+Duration: 53717106 ns
+Testing configuration: BM=8, BK=32, BN=128, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29114483 ns
+Duration: 29114483 ns
+Testing configuration: BM=8, BK=32, BN=128, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 35508613 ns
+Duration: 35508613 ns
+Testing configuration: BM=8, BK=32, BN=128, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 23290885 ns
+Duration: 23290885 ns
+Testing configuration: BM=8, BK=32, BN=128, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24510786 ns
+Duration: 24510786 ns
+Testing configuration: BM=8, BK=32, BN=128, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 21425641 ns
+Duration: 21425641 ns
+Testing configuration: BM=8, BK=64, BN=32, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 31271279 ns
+Duration: 31271279 ns
+Testing configuration: BM=8, BK=64, BN=64, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 33330857 ns
+Duration: 33330857 ns
+Testing configuration: BM=8, BK=64, BN=64, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 36564576 ns
+Duration: 36564576 ns
+Testing configuration: BM=8, BK=64, BN=64, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 25389405 ns
+Duration: 25389405 ns
+Testing configuration: BM=8, BK=64, BN=128, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 37282878 ns
+Duration: 37282878 ns
+Testing configuration: BM=8, BK=64, BN=128, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 55214190 ns
+Duration: 55214190 ns
+Testing configuration: BM=8, BK=64, BN=128, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24911008 ns
+Duration: 24911008 ns
+Testing configuration: BM=8, BK=64, BN=128, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29536915 ns
+Duration: 29536915 ns
+Testing configuration: BM=8, BK=64, BN=128, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24532704 ns
+Duration: 24532704 ns
+Testing configuration: BM=8, BK=128, BN=64, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 17768314 ns
+Duration: 17768314 ns
+Testing configuration: BM=8, BK=128, BN=128, TM=1, TN=4
+nvcc failed ptxas error   : Entry function '_Z14sgemmVectorizeiiifPfS_fS_' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_6jjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z17sgemm2DWarpTilingiiifPKfS0_fPf' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z13gemm_5_originjjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z8gemm_5_2jjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_5jjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+Configuration failed correctness check.
+Testing configuration: BM=8, BK=128, BN=128, TM=1, TN=8
+nvcc failed ptxas error   : Entry function '_Z14sgemmVectorizeiiifPfS_fS_' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_6jjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z17sgemm2DWarpTilingiiifPKfS0_fPf' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z13gemm_5_originjjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z8gemm_5_2jjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_5jjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+Configuration failed correctness check.
+Testing configuration: BM=8, BK=128, BN=128, TM=2, TN=4
+nvcc failed ptxas error   : Entry function '_Z14sgemmVectorizeiiifPfS_fS_' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_6jjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z17sgemm2DWarpTilingiiifPKfS0_fPf' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z13gemm_5_originjjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z8gemm_5_2jjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_5jjjPKfS0_Pfff' uses too much shared data (0x11000 bytes, 0xc000 max)
+Configuration failed correctness check.
+Testing configuration: BM=16, BK=4, BN=16, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19747150 ns
+Duration: 19747150 ns
+Testing configuration: BM=16, BK=4, BN=16, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 23201796 ns
+Duration: 23201796 ns
+Testing configuration: BM=16, BK=4, BN=16, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20890443 ns
+Duration: 20890443 ns
+Testing configuration: BM=16, BK=4, BN=32, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12882367 ns
+Duration: 12882367 ns
+Testing configuration: BM=16, BK=4, BN=32, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13484989 ns
+Duration: 13484989 ns
+Testing configuration: BM=16, BK=4, BN=32, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11391683 ns
+Duration: 11391683 ns
+Testing configuration: BM=16, BK=4, BN=32, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13517661 ns
+Duration: 13517661 ns
+Testing configuration: BM=16, BK=4, BN=64, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 15664023 ns
+Duration: 15664023 ns
+Testing configuration: BM=16, BK=4, BN=64, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13963581 ns
+Duration: 13963581 ns
+Testing configuration: BM=16, BK=4, BN=64, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13598781 ns
+Duration: 13598781 ns
+Testing configuration: BM=16, BK=4, BN=64, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10027015 ns
+Duration: 10027015 ns
+Testing configuration: BM=16, BK=4, BN=64, TM=16, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 8304683 ns
+Duration: 8304683 ns
+Testing configuration: BM=16, BK=4, BN=128, TM=1, TN=128
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 17012597 ns
+Duration: 17012597 ns
+Testing configuration: BM=16, BK=4, BN=128, TM=2, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 17309971 ns
+Duration: 17309971 ns
+Testing configuration: BM=16, BK=4, BN=128, TM=4, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19708046 ns
+Duration: 19708046 ns
+Testing configuration: BM=16, BK=4, BN=128, TM=8, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12917599 ns
+Duration: 12917599 ns
+Testing configuration: BM=16, BK=4, BN=128, TM=16, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11862593 ns
+Duration: 11862593 ns
+Testing configuration: BM=16, BK=8, BN=8, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29508659 ns
+Duration: 29508659 ns
+Testing configuration: BM=16, BK=8, BN=8, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29525395 ns
+Duration: 29525395 ns
+Testing configuration: BM=16, BK=8, BN=16, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12865726 ns
+Duration: 12865726 ns
+Testing configuration: BM=16, BK=8, BN=16, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20358763 ns
+Duration: 20358763 ns
+Testing configuration: BM=16, BK=8, BN=16, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12365216 ns
+Duration: 12365216 ns
+Testing configuration: BM=16, BK=8, BN=16, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 15721527 ns
+Duration: 15721527 ns
+Testing configuration: BM=16, BK=8, BN=16, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14974874 ns
+Duration: 14974874 ns
+Testing configuration: BM=16, BK=8, BN=32, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10221382 ns
+Duration: 10221382 ns
+Testing configuration: BM=16, BK=8, BN=32, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 18246096 ns
+Duration: 18246096 ns
+Testing configuration: BM=16, BK=8, BN=32, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 7886603 ns
+Duration: 7886603 ns
+Testing configuration: BM=16, BK=8, BN=32, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12690975 ns
+Duration: 12690975 ns
+Testing configuration: BM=16, BK=8, BN=32, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9305192 ns
+Duration: 9305192 ns
+Testing configuration: BM=16, BK=8, BN=32, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13608925 ns
+Duration: 13608925 ns
+Testing configuration: BM=16, BK=8, BN=32, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13282463 ns
+Duration: 13282463 ns
+Testing configuration: BM=16, BK=8, BN=64, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12712959 ns
+Duration: 12712959 ns
+Testing configuration: BM=16, BK=8, BN=64, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19690287 ns
+Duration: 19690287 ns
+Testing configuration: BM=16, BK=8, BN=64, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12730688 ns
+Duration: 12730688 ns
+Testing configuration: BM=16, BK=8, BN=64, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 18325297 ns
+Duration: 18325297 ns
+Testing configuration: BM=16, BK=8, BN=64, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10614597 ns
+Duration: 10614597 ns
+Testing configuration: BM=16, BK=8, BN=64, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 18026738 ns
+Duration: 18026738 ns
+Testing configuration: BM=16, BK=8, BN=64, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 7458477 ns
+Duration: 7458477 ns
+Testing configuration: BM=16, BK=8, BN=64, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14401531 ns
+Duration: 14401531 ns
+Testing configuration: BM=16, BK=8, BN=64, TM=16, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14546458 ns
+Duration: 14546458 ns
+Testing configuration: BM=16, BK=8, BN=128, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 15670808 ns
+Duration: 15670808 ns
+Testing configuration: BM=16, BK=8, BN=128, TM=1, TN=128
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 22484934 ns
+Duration: 22484934 ns
+Testing configuration: BM=16, BK=8, BN=128, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 28561046 ns
+Duration: 28561046 ns
+Testing configuration: BM=16, BK=8, BN=128, TM=2, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 18804398 ns
+Duration: 18804398 ns
+Testing configuration: BM=16, BK=8, BN=128, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16888405 ns
+Duration: 16888405 ns
+Testing configuration: BM=16, BK=8, BN=128, TM=4, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19697486 ns
+Duration: 19697486 ns
+Testing configuration: BM=16, BK=8, BN=128, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12216512 ns
+Duration: 12216512 ns
+Testing configuration: BM=16, BK=8, BN=128, TM=8, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12965758 ns
+Duration: 12965758 ns
+Testing configuration: BM=16, BK=8, BN=128, TM=16, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11905793 ns
+Duration: 11905793 ns
+Testing configuration: BM=16, BK=8, BN=128, TM=16, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6774606 ns
+Duration: 6774606 ns
+Testing configuration: BM=16, BK=16, BN=4, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 53387193 ns
+Duration: 53387193 ns
+Testing configuration: BM=16, BK=16, BN=8, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19630319 ns
+Duration: 19630319 ns
+Testing configuration: BM=16, BK=16, BN=8, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29284504 ns
+Duration: 29284504 ns
+Testing configuration: BM=16, BK=16, BN=8, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24971330 ns
+Duration: 24971330 ns
+Testing configuration: BM=16, BK=16, BN=16, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 15809721 ns
+Duration: 15809721 ns
+Testing configuration: BM=16, BK=16, BN=16, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14446044 ns
+Duration: 14446044 ns
+Testing configuration: BM=16, BK=16, BN=16, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 23521926 ns
+Duration: 23521926 ns
+Testing configuration: BM=16, BK=16, BN=16, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13885694 ns
+Duration: 13885694 ns
+Testing configuration: BM=16, BK=16, BN=16, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19095760 ns
+Duration: 19095760 ns
+Testing configuration: BM=16, BK=16, BN=16, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16470005 ns
+Duration: 16470005 ns
+Testing configuration: BM=16, BK=16, BN=32, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12107745 ns
+Duration: 12107745 ns
+Testing configuration: BM=16, BK=16, BN=32, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13616701 ns
+Duration: 13616701 ns
+Testing configuration: BM=16, BK=16, BN=32, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 22843589 ns
+Duration: 22843589 ns
+Testing configuration: BM=16, BK=16, BN=32, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10206437 ns
+Duration: 10206437 ns
+Testing configuration: BM=16, BK=16, BN=32, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13438141 ns
+Duration: 13438141 ns
+Testing configuration: BM=16, BK=16, BN=32, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16716565 ns
+Duration: 16716565 ns
+Testing configuration: BM=16, BK=16, BN=32, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10271398 ns
+Duration: 10271398 ns
+Testing configuration: BM=16, BK=16, BN=32, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16007864 ns
+Duration: 16007864 ns
+Testing configuration: BM=16, BK=16, BN=32, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 15534905 ns
+Duration: 15534905 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 21665417 ns
+Duration: 21665417 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 17197364 ns
+Duration: 17197364 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19264368 ns
+Duration: 19264368 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13018105 ns
+Duration: 13018105 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19647438 ns
+Duration: 19647438 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 18315826 ns
+Duration: 18315826 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9792007 ns
+Duration: 9792007 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 15200058 ns
+Duration: 15200058 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 15596665 ns
+Duration: 15596665 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12193090 ns
+Duration: 12193090 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14444540 ns
+Duration: 14444540 ns
+Testing configuration: BM=16, BK=16, BN=64, TM=16, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14481917 ns
+Duration: 14481917 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 44568530 ns
+Duration: 44568530 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 17115029 ns
+Duration: 17115029 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=1, TN=128
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 22760679 ns
+Duration: 22760679 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 28627738 ns
+Duration: 28627738 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 26052001 ns
+Duration: 26052001 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=2, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16010071 ns
+Duration: 16010071 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12352160 ns
+Duration: 12352160 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16900630 ns
+Duration: 16900630 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=4, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 17559572 ns
+Duration: 17559572 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13977085 ns
+Duration: 13977085 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11722179 ns
+Duration: 11722179 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=8, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12731231 ns
+Duration: 12731231 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=16, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13584062 ns
+Duration: 13584062 ns
+Testing configuration: BM=16, BK=16, BN=128, TM=16, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12271010 ns
+Duration: 12271010 ns
+Testing configuration: BM=16, BK=32, BN=8, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 22953925 ns
+Duration: 22953925 ns
+Testing configuration: BM=16, BK=32, BN=16, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19110127 ns
+Duration: 19110127 ns
+Testing configuration: BM=16, BK=32, BN=16, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 18215314 ns
+Duration: 18215314 ns
+Testing configuration: BM=16, BK=32, BN=16, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 15520250 ns
+Duration: 15520250 ns
+Testing configuration: BM=16, BK=32, BN=32, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 15758232 ns
+Duration: 15758232 ns
+Testing configuration: BM=16, BK=32, BN=32, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 17865074 ns
+Duration: 17865074 ns
+Testing configuration: BM=16, BK=32, BN=32, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 18426480 ns
+Duration: 18426480 ns
+Testing configuration: BM=16, BK=32, BN=32, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11250210 ns
+Duration: 11250210 ns
+Testing configuration: BM=16, BK=32, BN=32, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 18238449 ns
+Duration: 18238449 ns
+Testing configuration: BM=16, BK=32, BN=32, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14679482 ns
+Duration: 14679482 ns
+Testing configuration: BM=16, BK=32, BN=64, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24538881 ns
+Duration: 24538881 ns
+Testing configuration: BM=16, BK=32, BN=64, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 26045724 ns
+Duration: 26045724 ns
+Testing configuration: BM=16, BK=32, BN=64, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19661676 ns
+Duration: 19661676 ns
+Testing configuration: BM=16, BK=32, BN=64, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10924548 ns
+Duration: 10924548 ns
+Testing configuration: BM=16, BK=32, BN=64, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 17467986 ns
+Duration: 17467986 ns
+Testing configuration: BM=16, BK=32, BN=64, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 17200338 ns
+Duration: 17200338 ns
+Testing configuration: BM=16, BK=32, BN=64, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12014976 ns
+Duration: 12014976 ns
+Testing configuration: BM=16, BK=32, BN=64, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12736447 ns
+Duration: 12736447 ns
+Testing configuration: BM=16, BK=32, BN=64, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14215706 ns
+Duration: 14215706 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 47250823 ns
+Duration: 47250823 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 44401517 ns
+Duration: 44401517 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19384750 ns
+Duration: 19384750 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19653326 ns
+Duration: 19653326 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 26117756 ns
+Duration: 26117756 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 26079804 ns
+Duration: 26079804 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12152769 ns
+Duration: 12152769 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14780955 ns
+Duration: 14780955 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16814774 ns
+Duration: 16814774 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14102076 ns
+Duration: 14102076 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11877026 ns
+Duration: 11877026 ns
+Testing configuration: BM=16, BK=32, BN=128, TM=16, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13963580 ns
+Duration: 13963580 ns
+Testing configuration: BM=16, BK=64, BN=16, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 21396009 ns
+Duration: 21396009 ns
+Testing configuration: BM=16, BK=64, BN=32, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16614165 ns
+Duration: 16614165 ns
+Testing configuration: BM=16, BK=64, BN=32, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 22929060 ns
+Duration: 22929060 ns
+Testing configuration: BM=16, BK=64, BN=32, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16434133 ns
+Duration: 16434133 ns
+Testing configuration: BM=16, BK=64, BN=64, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16759987 ns
+Duration: 16759987 ns
+Testing configuration: BM=16, BK=64, BN=64, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 27244632 ns
+Duration: 27244632 ns
+Testing configuration: BM=16, BK=64, BN=64, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 28625268 ns
+Duration: 28625268 ns
+Testing configuration: BM=16, BK=64, BN=64, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 18303312 ns
+Duration: 18303312 ns
+Testing configuration: BM=16, BK=64, BN=64, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19807213 ns
+Duration: 19807213 ns
+Testing configuration: BM=16, BK=64, BN=64, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14318267 ns
+Duration: 14318267 ns
+Testing configuration: BM=16, BK=64, BN=128, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29337079 ns
+Duration: 29337079 ns
+Testing configuration: BM=16, BK=64, BN=128, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 44944559 ns
+Duration: 44944559 ns
+Testing configuration: BM=16, BK=64, BN=128, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 44711151 ns
+Duration: 44711151 ns
+Testing configuration: BM=16, BK=64, BN=128, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19084175 ns
+Duration: 19084175 ns
+Testing configuration: BM=16, BK=64, BN=128, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20035307 ns
+Duration: 20035307 ns
+Testing configuration: BM=16, BK=64, BN=128, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 31915790 ns
+Duration: 31915790 ns
+Testing configuration: BM=16, BK=64, BN=128, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14403356 ns
+Duration: 14403356 ns
+Testing configuration: BM=16, BK=64, BN=128, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 17898961 ns
+Duration: 17898961 ns
+Testing configuration: BM=16, BK=64, BN=128, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 7986924 ns
+Duration: 7986924 ns
+Testing configuration: BM=16, BK=128, BN=32, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 26248509 ns
+Duration: 26248509 ns
+Testing configuration: BM=16, BK=128, BN=64, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 21879079 ns
+Duration: 21879079 ns
+Testing configuration: BM=16, BK=128, BN=64, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 29473395 ns
+Duration: 29473395 ns
+Testing configuration: BM=16, BK=128, BN=64, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 18245201 ns
+Duration: 18245201 ns
+Testing configuration: BM=16, BK=128, BN=128, TM=1, TN=4
+nvcc failed ptxas error   : Entry function '_Z14sgemmVectorizeiiifPfS_fS_' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_6jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z17sgemm2DWarpTilingiiifPKfS0_fPf' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z13gemm_5_originjjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z8gemm_5_2jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_5jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+Configuration failed correctness check.
+Testing configuration: BM=16, BK=128, BN=128, TM=1, TN=8
+nvcc failed ptxas error   : Entry function '_Z14sgemmVectorizeiiifPfS_fS_' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_6jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z17sgemm2DWarpTilingiiifPKfS0_fPf' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z13gemm_5_originjjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z8gemm_5_2jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_5jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+Configuration failed correctness check.
+Testing configuration: BM=16, BK=128, BN=128, TM=1, TN=16
+nvcc failed ptxas error   : Entry function '_Z14sgemmVectorizeiiifPfS_fS_' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_6jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z17sgemm2DWarpTilingiiifPKfS0_fPf' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z13gemm_5_originjjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z8gemm_5_2jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_5jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+Configuration failed correctness check.
+Testing configuration: BM=16, BK=128, BN=128, TM=2, TN=4
+nvcc failed ptxas error   : Entry function '_Z14sgemmVectorizeiiifPfS_fS_' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_6jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z17sgemm2DWarpTilingiiifPKfS0_fPf' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z13gemm_5_originjjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z8gemm_5_2jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_5jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+Configuration failed correctness check.
+Testing configuration: BM=16, BK=128, BN=128, TM=2, TN=8
+nvcc failed ptxas error   : Entry function '_Z14sgemmVectorizeiiifPfS_fS_' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_6jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z17sgemm2DWarpTilingiiifPKfS0_fPf' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z13gemm_5_originjjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z8gemm_5_2jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_5jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+Configuration failed correctness check.
+Testing configuration: BM=16, BK=128, BN=128, TM=4, TN=4
+nvcc failed ptxas error   : Entry function '_Z14sgemmVectorizeiiifPfS_fS_' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_6jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z17sgemm2DWarpTilingiiifPKfS0_fPf' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z13gemm_5_originjjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z8gemm_5_2jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+ptxas error   : Entry function '_Z6gemm_5jjjPKfS0_Pfff' uses too much shared data (0x12000 bytes, 0xc000 max)
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=4, BN=32, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10457285 ns
+Duration: 10457285 ns
+Testing configuration: BM=32, BK=4, BN=32, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10434308 ns
+Duration: 10434308 ns
+Testing configuration: BM=32, BK=4, BN=32, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10476100 ns
+Duration: 10476100 ns
+Testing configuration: BM=32, BK=4, BN=32, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 7739948 ns
+Duration: 7739948 ns
+Testing configuration: BM=32, BK=4, BN=64, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 7121390 ns
+Duration: 7121390 ns
+Testing configuration: BM=32, BK=4, BN=64, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 7052621 ns
+Duration: 7052621 ns
+Testing configuration: BM=32, BK=4, BN=64, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9115016 ns
+Duration: 9115016 ns
+Testing configuration: BM=32, BK=4, BN=64, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6057680 ns
+Duration: 6057680 ns
+Testing configuration: BM=32, BK=4, BN=64, TM=16, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 3831734 ns
+Duration: 3831734 ns
+Testing configuration: BM=32, BK=4, BN=128, TM=1, TN=128
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9963686 ns
+Duration: 9963686 ns
+Testing configuration: BM=32, BK=4, BN=128, TM=2, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6964814 ns
+Duration: 6964814 ns
+Testing configuration: BM=32, BK=4, BN=128, TM=4, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14111290 ns
+Duration: 14111290 ns
+Testing configuration: BM=32, BK=4, BN=128, TM=8, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9516263 ns
+Duration: 9516263 ns
+Testing configuration: BM=32, BK=4, BN=128, TM=16, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5753648 ns
+Duration: 5753648 ns
+Testing configuration: BM=32, BK=4, BN=128, TM=32, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5847472 ns
+Duration: 5847472 ns
+Testing configuration: BM=32, BK=8, BN=16, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11236962 ns
+Duration: 11236962 ns
+Testing configuration: BM=32, BK=8, BN=16, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13641948 ns
+Duration: 13641948 ns
+Testing configuration: BM=32, BK=8, BN=16, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13611164 ns
+Duration: 13611164 ns
+Testing configuration: BM=32, BK=8, BN=32, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6963502 ns
+Duration: 6963502 ns
+Testing configuration: BM=32, BK=8, BN=32, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9935013 ns
+Duration: 9935013 ns
+Testing configuration: BM=32, BK=8, BN=32, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6991438 ns
+Duration: 6991438 ns
+Testing configuration: BM=32, BK=8, BN=32, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 8813064 ns
+Duration: 8813064 ns
+Testing configuration: BM=32, BK=8, BN=32, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6161264 ns
+Duration: 6161264 ns
+Testing configuration: BM=32, BK=8, BN=32, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6467023 ns
+Duration: 6467023 ns
+Testing configuration: BM=32, BK=8, BN=32, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6324559 ns
+Duration: 6324559 ns
+Testing configuration: BM=32, BK=8, BN=64, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10631332 ns
+Duration: 10631332 ns
+Testing configuration: BM=32, BK=8, BN=64, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 7655117 ns
+Duration: 7655117 ns
+Testing configuration: BM=32, BK=8, BN=64, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10934244 ns
+Duration: 10934244 ns
+Testing configuration: BM=32, BK=8, BN=64, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9950757 ns
+Duration: 9950757 ns
+Testing configuration: BM=32, BK=8, BN=64, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6455119 ns
+Duration: 6455119 ns
+Testing configuration: BM=32, BK=8, BN=64, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 7157966 ns
+Duration: 7157966 ns
+Testing configuration: BM=32, BK=8, BN=64, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5847121 ns
+Duration: 5847121 ns
+Testing configuration: BM=32, BK=8, BN=64, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 4318068 ns
+Duration: 4318068 ns
+Testing configuration: BM=32, BK=8, BN=64, TM=16, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6258159 ns
+Duration: 6258159 ns
+Testing configuration: BM=32, BK=8, BN=128, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13421116 ns
+Duration: 13421116 ns
+Testing configuration: BM=32, BK=8, BN=128, TM=1, TN=128
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10629862 ns
+Duration: 10629862 ns
+Testing configuration: BM=32, BK=8, BN=128, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 22946053 ns
+Duration: 22946053 ns
+Testing configuration: BM=32, BK=8, BN=128, TM=2, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10593828 ns
+Duration: 10593828 ns
+Testing configuration: BM=32, BK=8, BN=128, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11206242 ns
+Duration: 11206242 ns
+Testing configuration: BM=32, BK=8, BN=128, TM=4, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13100925 ns
+Duration: 13100925 ns
+Testing configuration: BM=32, BK=8, BN=128, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5801233 ns
+Duration: 5801233 ns
+Testing configuration: BM=32, BK=8, BN=128, TM=8, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 8186442 ns
+Duration: 8186442 ns
+Testing configuration: BM=32, BK=8, BN=128, TM=16, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5835921 ns
+Duration: 5835921 ns
+Testing configuration: BM=32, BK=8, BN=128, TM=16, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9503430 ns
+Duration: 9503430 ns
+Testing configuration: BM=32, BK=8, BN=128, TM=32, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9420838 ns
+Duration: 9420838 ns
+Testing configuration: BM=32, BK=16, BN=8, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 15485271 ns
+Duration: 15485271 ns
+Testing configuration: BM=32, BK=16, BN=8, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 24462848 ns
+Duration: 24462848 ns
+Testing configuration: BM=32, BK=16, BN=16, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10905955 ns
+Duration: 10905955 ns
+Testing configuration: BM=32, BK=16, BN=16, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14016603 ns
+Duration: 14016603 ns
+Testing configuration: BM=32, BK=16, BN=16, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10525413 ns
+Duration: 10525413 ns
+Testing configuration: BM=32, BK=16, BN=16, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10305094 ns
+Duration: 10305094 ns
+Testing configuration: BM=32, BK=16, BN=16, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13550270 ns
+Duration: 13550270 ns
+Testing configuration: BM=32, BK=16, BN=32, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13696125 ns
+Duration: 13696125 ns
+Testing configuration: BM=32, BK=16, BN=32, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9383944 ns
+Duration: 9383944 ns
+Testing configuration: BM=32, BK=16, BN=32, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10208933 ns
+Duration: 10208933 ns
+Testing configuration: BM=32, BK=16, BN=32, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9259944 ns
+Duration: 9259944 ns
+Testing configuration: BM=32, BK=16, BN=32, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9192360 ns
+Duration: 9192360 ns
+Testing configuration: BM=32, BK=16, BN=32, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9242921 ns
+Duration: 9242921 ns
+Testing configuration: BM=32, BK=16, BN=32, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5892752 ns
+Duration: 5892752 ns
+Testing configuration: BM=32, BK=16, BN=32, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9297031 ns
+Duration: 9297031 ns
+Testing configuration: BM=32, BK=16, BN=32, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9103176 ns
+Duration: 9103176 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 19872810 ns
+Duration: 19872810 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13779770 ns
+Duration: 13779770 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13379355 ns
+Duration: 13379355 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10920067 ns
+Duration: 10920067 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13690491 ns
+Duration: 13690491 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 8180010 ns
+Duration: 8180010 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5856592 ns
+Duration: 5856592 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 8931880 ns
+Duration: 8931880 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10377860 ns
+Duration: 10377860 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5897072 ns
+Duration: 5897072 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 7245837 ns
+Duration: 7245837 ns
+Testing configuration: BM=32, BK=16, BN=64, TM=16, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9133863 ns
+Duration: 9133863 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 39963376 ns
+Duration: 39963376 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14910358 ns
+Duration: 14910358 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=1, TN=128
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13312315 ns
+Duration: 13312315 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 22957151 ns
+Duration: 22957151 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 21922146 ns
+Duration: 21922146 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=2, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10579010 ns
+Duration: 10579010 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 8620712 ns
+Duration: 8620712 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=4, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12664284 ns
+Duration: 12664284 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=4, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13040442 ns
+Duration: 13040442 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5867920 ns
+Duration: 5867920 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=8, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 8965319 ns
+Duration: 8965319 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=8, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10002819 ns
+Duration: 10002819 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=16, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6859372 ns
+Duration: 6859372 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=16, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 4287154 ns
+Duration: 4287154 ns
+Testing configuration: BM=32, BK=16, BN=128, TM=32, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 6502413 ns
+Duration: 6502413 ns
+Testing configuration: BM=32, BK=32, BN=4, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 53430276 ns
+Duration: 53430276 ns
+Testing configuration: BM=32, BK=32, BN=8, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 16271954 ns
+Duration: 16271954 ns
+Testing configuration: BM=32, BK=32, BN=8, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 21870561 ns
+Duration: 21870561 ns
+Testing configuration: BM=32, BK=32, BN=8, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 21502594 ns
+Duration: 21502594 ns
+Testing configuration: BM=32, BK=32, BN=16, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14840374 ns
+Duration: 14840374 ns
+Testing configuration: BM=32, BK=32, BN=16, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11107904 ns
+Duration: 11107904 ns
+Testing configuration: BM=32, BK=32, BN=16, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12317598 ns
+Duration: 12317598 ns
+Testing configuration: BM=32, BK=32, BN=16, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10668514 ns
+Duration: 10668514 ns
+Testing configuration: BM=32, BK=32, BN=16, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12442813 ns
+Duration: 12442813 ns
+Testing configuration: BM=32, BK=32, BN=16, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12498301 ns
+Duration: 12498301 ns
+Testing configuration: BM=32, BK=32, BN=32, TM=1, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 14564983 ns
+Duration: 14564983 ns
+Testing configuration: BM=32, BK=32, BN=32, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 13808314 ns
+Duration: 13808314 ns
+Testing configuration: BM=32, BK=32, BN=32, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9574053 ns
+Duration: 9574053 ns
+Testing configuration: BM=32, BK=32, BN=32, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11611679 ns
+Duration: 11611679 ns
+Testing configuration: BM=32, BK=32, BN=32, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 7053229 ns
+Duration: 7053229 ns
+Testing configuration: BM=32, BK=32, BN=32, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5631440 ns
+Duration: 5631440 ns
+Testing configuration: BM=32, BK=32, BN=32, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11055650 ns
+Duration: 11055650 ns
+Testing configuration: BM=32, BK=32, BN=32, TM=4, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 8894471 ns
+Duration: 8894471 ns
+Testing configuration: BM=32, BK=32, BN=32, TM=4, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5698481 ns
+Duration: 5698481 ns
+Testing configuration: BM=32, BK=32, BN=32, TM=8, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10422147 ns
+Duration: 10422147 ns
+Testing configuration: BM=32, BK=32, BN=64, TM=1, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20649703 ns
+Duration: 20649703 ns
+Testing configuration: BM=32, BK=32, BN=64, TM=1, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 20573863 ns
+Duration: 20573863 ns
+Testing configuration: BM=32, BK=32, BN=64, TM=1, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 12477406 ns
+Duration: 12477406 ns
+Testing configuration: BM=32, BK=32, BN=64, TM=1, TN=64
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 10737187 ns
+Duration: 10737187 ns
+Testing configuration: BM=32, BK=32, BN=64, TM=2, TN=4
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 9154054 ns
+Duration: 9154054 ns
+Testing configuration: BM=32, BK=32, BN=64, TM=2, TN=8
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 11490016 ns
+Duration: 11490016 ns
+Testing configuration: BM=32, BK=32, BN=64, TM=2, TN=16
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 7582379 ns
+Duration: 7582379 ns
+Testing configuration: BM=32, BK=32, BN=64, TM=2, TN=32
+Run completed successfully
+type of durations: <class 'numpy.int64'>
+Fetched kernel duration: 5709588 ns
+Duration: 5709588 ns
+Testing configuration: BM=32, BK=32, BN=64, TM=4, TN=4
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=64, TM=4, TN=8
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=64, TM=4, TN=16
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=64, TM=8, TN=4
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=64, TM=8, TN=8
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=64, TM=16, TN=4
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=1, TN=16
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=1, TN=32
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=1, TN=64
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=1, TN=128
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=2, TN=8
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=2, TN=16
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=2, TN=32
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=2, TN=64
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=4, TN=4
+nsys profiling failed
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=4, TN=8
+nvcc failed /usr/local/cuda-12.8/nvvm/bin/cicc: IO error: Permission denied
+ptxas fatal   : Input file '/tmp/tmpxft_003da31e_00000000-6_gemm.ptx' could not be opened
+ptxas fatal   : Ptx assembly aborted due to errors
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da49a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da49c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da49e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4a0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4a2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4a4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4a6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=32, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4a8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=8, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4aa_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=16, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4ac_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=16, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4ae_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=16, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4b0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=32, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4b2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=32, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4b4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=32, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4b6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=32, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4b8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=32, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4ba_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=32, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4bc_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=64, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4be_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=64, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4c0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=64, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4c2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=64, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4c4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=64, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4c7_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=64, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4c9_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=64, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4cb_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=64, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4cd_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=64, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4cf_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=64, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4d1_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4d3_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4d5_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4d7_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4d9_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4db_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4dd_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4df_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4e1_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4e3_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4e5_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4e7_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4e9_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4eb_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=64, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4ed_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=16, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4ef_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=32, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4f1_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=32, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4f3_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=32, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4f5_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=64, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4f7_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=64, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4f9_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=64, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4fb_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=64, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4fd_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=64, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da4ff_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=64, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da501_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=128, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da503_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=128, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da505_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=128, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da507_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=128, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da509_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=128, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da50b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=128, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da50d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=128, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da50f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=128, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da511_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=128, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da513_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=32, BK=128, BN=128, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da515_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=4, BN=64, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da517_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=4, BN=64, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da519_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=4, BN=64, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da51b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=4, BN=64, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da51d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=4, BN=64, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da51f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=4, BN=128, TM=1, TN=128
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da521_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=4, BN=128, TM=2, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da523_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=4, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da525_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=4, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da527_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=4, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da529_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=4, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da52b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=32, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da52d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=32, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da52f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=32, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da531_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=32, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da533_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=64, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da535_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=64, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da537_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=64, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da539_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=64, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da53b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=64, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da53d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=64, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da53f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=64, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da541_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=64, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da543_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=64, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da546_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=128, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da54a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=128, TM=1, TN=128
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da54c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=128, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da54e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=128, TM=2, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da550_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da552_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da554_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da556_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da558_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da55a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da55c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=8, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da55e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=16, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da560_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=16, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da562_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=16, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da564_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=32, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da566_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=32, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da568_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=32, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da56a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=32, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da56c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=32, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da56e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=32, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da573_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=32, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da575_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da577_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da579_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da57b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da57d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da57f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da581_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da583_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da585_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da587_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da58a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da58c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=64, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da58e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da590_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da592_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=1, TN=128
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da594_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da596_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da598_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=2, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da59a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da59c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da59e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5a0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5a2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5a4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5a6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5a8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5aa_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=16, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5ac_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=8, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5ae_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=8, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5b0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=16, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5b2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=16, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5b4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=16, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5b6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=16, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5b8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=16, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5ba_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=32, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5bc_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=32, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5be_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=32, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5c0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=32, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5c2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=32, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5c4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=32, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5c6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=32, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5c8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=32, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5ca_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=32, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5cc_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5ce_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5d0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5d2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5d4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5d6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5d8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5da_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5dc_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5de_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5e0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5e2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5e4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5e6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=64, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5e8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5ea_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5ec_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5ee_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=1, TN=128
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5f0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5f2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5f4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5f7_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=2, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5fc_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da5fe_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da600_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da602_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da604_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da606_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da608_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da60b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da610_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da614_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=32, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da616_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=4, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da618_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=8, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da61a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=8, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da61c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=8, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da61e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=16, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da620_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=16, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da622_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=16, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da624_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=16, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da626_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=16, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da628_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=16, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da62a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=32, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da62c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=32, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da62e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=32, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da630_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=32, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da632_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=32, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da634_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=32, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da636_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=32, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da638_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=32, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da63a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=32, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da63c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=32, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da63e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da640_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da642_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da644_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da646_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da648_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da64a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da64c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da64e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da650_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da652_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da654_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da656_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da658_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da65a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=64, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da65c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da65e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da660_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da662_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da664_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=1, TN=128
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da666_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da668_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da66a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da66c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da66e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=2, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da670_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da672_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da674_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da676_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da678_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da67a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da67c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da67e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da680_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da682_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=64, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da684_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=8, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da686_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=16, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da688_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=16, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da68a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=16, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da68c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=32, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da68e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=32, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da690_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=32, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da692_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=32, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da694_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=32, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da696_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=32, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da698_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=64, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da69a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=64, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da69c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=64, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da69e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=64, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6a0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=64, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6a2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=64, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6a4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=64, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6a6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=64, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6a8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=64, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6aa_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=64, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6ac_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6ae_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6b0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6b2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6b4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6b6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6b8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6ba_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6bc_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6be_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6c0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6c2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6c4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6c6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=64, BK=128, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6c8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=4, BN=128, TM=1, TN=128
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6ca_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=4, BN=128, TM=2, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6cc_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=4, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6ce_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=4, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6d0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=4, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6d2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=4, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6d4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=64, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6d6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=64, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6d8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=64, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6da_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=64, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6dc_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=64, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6de_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=128, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6e0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=128, TM=1, TN=128
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6e2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=128, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6e4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=128, TM=2, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6e6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6e8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6ea_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6ec_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6ee_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6f0_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6f2_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=8, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6f4_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=32, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6f6_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=32, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6f8_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=32, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6fa_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=32, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6fc_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=64, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da6fe_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=64, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da700_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=64, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da702_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=64, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da704_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=64, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da706_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=64, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da708_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=64, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da70a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=64, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da70c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=64, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da70e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da710_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da712_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=1, TN=128
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da714_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da716_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da718_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=2, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da71a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da71c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da71e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da720_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da722_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da724_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da726_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da728_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da72a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=16, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da72c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=16, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da72e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=16, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da730_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=16, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da732_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=32, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da734_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=32, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da736_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=32, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da738_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=32, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da73a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=32, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da73c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=32, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da73e_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=32, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da740_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da742_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da744_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da746_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da748_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da74a_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da74c_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da74f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da754_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da757_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da759_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da75b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=64, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da75d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da75f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da761_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da763_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=1, TN=128
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da765_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da767_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da769_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da76b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=2, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da76d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da76f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da771_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da773_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da775_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da777_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da779_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da77b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da77d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da77f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=32, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da781_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=8, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da783_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=8, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da785_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=16, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da787_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=16, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da789_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=16, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da78b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=16, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da78d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=16, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da78f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=32, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da791_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=32, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da793_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=32, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da795_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=32, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da797_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=32, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da799_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=32, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da79b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=32, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da79d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=32, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da79f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=32, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7a1_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7a3_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7a5_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7a7_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7a9_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7ab_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7ad_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7af_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7b1_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7b3_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7b5_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7b7_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7b9_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7bb_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=64, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7bd_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7bf_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7c1_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7c3_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=1, TN=128
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7c5_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7c7_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7c9_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7cb_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=2, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7cd_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7cf_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7d1_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7d3_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7d5_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7d7_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7d9_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7db_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7dd_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7df_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=64, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7e1_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=4, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7e3_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=8, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7e5_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=8, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7e7_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=8, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7e9_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=16, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7eb_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=16, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7ed_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=16, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7ef_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=16, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7f1_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=16, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7f3_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=16, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7f5_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=32, TM=1, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7f7_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=32, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7f9_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=32, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7fb_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=32, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7fd_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=32, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da7ff_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=32, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da801_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=32, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da803_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=32, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da805_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=32, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da807_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=32, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da809_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=1, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da80b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da80d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da80f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da811_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=2, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da813_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da815_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da817_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da819_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da81b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da81d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da81f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da821_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da823_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=64, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da825_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=1, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da827_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=1, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da829_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=1, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da82b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=1, TN=128
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da82d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=2, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da82f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=2, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da831_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=2, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da833_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=2, TN=64
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da835_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=4, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da837_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=4, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da839_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=4, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da83b_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=4, TN=32
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da83d_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=8, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da83f_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=8, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da841_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=8, TN=16
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da843_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=16, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da845_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=16, TN=8
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da847_0000000a'
+Configuration failed correctness check.
+Testing configuration: BM=128, BK=128, BN=128, TM=32, TN=4
+nvcc failed nvcc fatal   : Could not open output file '/tmp/tmpxft_003da849_0000000a'
+Configuration failed correctness check.
+Best configuration: BM=32, BK=4, BN=64, TM=16, TN=4 with duration 3831734 ns
